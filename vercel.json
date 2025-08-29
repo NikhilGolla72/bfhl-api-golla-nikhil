@@ -1,32 +1,15 @@
 {
   "version": 2,
-  "name": "data-classification-api-service",
   "builds": [
     { 
       "src": "index.js", 
-      "use": "@vercel/node",
-      "config": {
-        "maxLambdaSize": "50mb"
-      }
+      "use": "@vercel/node"
     }
   ],
   "routes": [
-    { "src": "/bfhl", "dest": "/index.js", "methods": ["POST", "OPTIONS"] },
-    { "src": "/health", "dest": "/index.js", "methods": ["GET"] },
+    { "src": "/bfhl", "dest": "/index.js" },
+    { "src": "/health", "dest": "/index.js" },
     { "src": "/(.*)", "dest": "/index.js" }
-  ],
-  "env": {
-    "NODE_ENV": "production"
-  },
-  "headers": [
-    {
-      "source": "/(.*)",
-      "headers": [
-        { "key": "Access-Control-Allow-Origin", "value": "*" },
-        { "key": "Access-Control-Allow-Methods", "value": "GET, POST, OPTIONS" },
-        { "key": "Access-Control-Allow-Headers", "value": "Content-Type, Authorization" }
-      ]
-    }
   ]
 }
   
