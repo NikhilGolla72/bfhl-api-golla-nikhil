@@ -1,0 +1,44 @@
+{
+  "name": "data-classification-api-service",
+  "version": "1.2.0",
+  "main": "index.js",
+  "type": "module",
+  "description": "Advanced REST API service for comprehensive data classification and processing with support for numerical analysis, alphabetical string manipulation, and special character identification",
+  "keywords": [
+    "api", 
+    "data-processing", 
+    "classification", 
+    "nodejs", 
+    "express", 
+    "rest-api",
+    "string-manipulation",
+    "numerical-analysis"
+  ],
+  "author": {
+    "name": "Golla Nikhil",
+    "email": "nikhil.2022@vitstudent.ac.in",
+    "registration": "22BCT0318"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gollanikhil/data-classification-api"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "echo \"Tests will be implemented in future version\" && exit 0",
+    "lint": "echo \"Linting configuration pending\" && exit 0"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {},
+  "homepage": "https://github.com/gollanikhil/data-classification-api#readme"
+}
